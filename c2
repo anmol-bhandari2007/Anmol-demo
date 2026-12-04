@@ -1,0 +1,16 @@
+//  No Argument with Return Value
+#include <stdio.h>
+int add();
+int main()
+{
+    int sum;
+    sum = add();
+    printf("Sum = %d", sum);
+    
+}
+
+int add(){
+    int a = 10, b = 20;
+    return a + b;
+}
+
